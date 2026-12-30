@@ -1,0 +1,32 @@
+[
+    {
+        "Testcase_ID": "TC01_Login Functionality",
+        "Username": "Admin",
+        "Password": "admin123",
+        "Emp_First_Name": "Anusha",
+        "Emp_last_Name":"Trainer",
+        "Employee_ID": "9898",
+        "Emp_User": "Anusha",
+        "Emp_Pass": "Anu123"
+    },
+    {
+        "Testcase_ID": "TC02_Login Functionality",
+        "Username": "Admin",
+        "Password": "admin123",
+        "Emp_First_Name": "Anusha",
+        "Emp_last_Name":"Trainer",
+        "Employee_ID": "9898",
+        "Emp_User": "Anusha",
+        "Emp_Pass": "Anu123"
+    },
+    {
+        "Testcase_ID": "TC03_Login Functionality",
+        "Username": "Admin",
+        "Password": "admin123",
+        "Emp_First_Name": "Anusha",
+        "Emp_last_Name":"Trainer",
+        "Employee_ID": "9898",
+        "Emp_User": "Anusha",
+        "Emp_Pass": "Anu123"
+    }
+]

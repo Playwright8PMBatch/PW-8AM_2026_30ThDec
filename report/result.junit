@@ -1,0 +1,72 @@
+<testsuites id="" name="" tests="3" failures="0" skipped="0" errors="1" time="106.16216100000001">
+<testsuite name="OrangeEmp.spec.ts" timestamp="2026-12-30T02:34:09.170Z" hostname="chromium" tests="3" failures="0" skipped="0" time="99.236" errors="1">
+<testcase name="TC01_Login Functionality" classname="OrangeEmp.spec.ts" time="87.643">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\OrangeEmp-TC01-Login-Functionality-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\OrangeEmp-TC01-Login-Functionality-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\OrangeEmp-TC01-Login-Functionality-chromium\error-context.md]]
+
+[[ATTACHMENT|..\test-results\OrangeEmp-TC01-Login-Functionality-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 80000ms exceeded." type="Error">
+<![CDATA[  [chromium] › OrangeEmp.spec.ts:19:1 › TC01_Login Functionality ───────────────────────────────────
+
+    Test timeout of 80000ms exceeded.
+
+    Error: locator.click: Test timeout of 80000ms exceeded.
+    Call log:
+      - waiting for getByRole('presentation', { name: 'PIM' })
+
+
+       at ..\pages\PIM\EmployeePage.ts:46
+
+      44 |
+      45 |     async clickPIM(){
+    > 46 |         await this.page.getByRole('presentation',{name:'PIM'}).click();
+         |                                                                ^
+      47 |     }
+      48 |     async addEmployee(details: LoginData): Promise<void> {
+      49 |         await this.firstNameInput.fill(details.Emp_First_Name);
+        at EmployeePage.clickPIM (C:\Users\Anusha\Desktop\Playwright Projects\PW_8AM_Dec 2026\pages\PIM\EmployeePage.ts:46:64)
+        at C:\Users\Anusha\Desktop\Playwright Projects\PW_8AM_Dec 2026\tests\OrangeEmp.spec.ts:24:19
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\OrangeEmp-TC01-Login-Functionality-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\OrangeEmp-TC01-Login-Functionality-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\OrangeEmp-TC01-Login-Functionality-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\OrangeEmp-TC01-Login-Functionality-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\OrangeEmp-TC01-Login-Functionality-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="TC02_Login CSV Data" classname="OrangeEmp.spec.ts" time="5.746">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\OrangeEmp-TC02-Login-CSV-Data-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Read Json Data for login Page" classname="OrangeEmp.spec.ts" time="5.847">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\OrangeEmp-Read-Json-Data-for-login-Page-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

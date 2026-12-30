@@ -1,0 +1,3 @@
+Testcase_ID,Username,Password,Emp_First_Name,Emp_last_Name,Employee_ID,Emp_User,Emp_Pass
+TC01_Login Functionality,Admin,admin123,Anusha,Trainer,9898,Anusha,Anu123
+TC02_Login CSV Data,Admin, admin123,Anusha,Trainer,9999,Anusha,Anu123

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in to your ShopEase account.">
+  <title>Sign in | ShopEase</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      color: #17211d;
+      background: #f5f7f4;
+      font-synthesis: none;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 32px 20px;
+    }
+
+    .page {
+      width: min(100%, 980px);
+      min-height: 600px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      overflow: hidden;
+      background: #fff;
+      border-radius: 24px;
+      box-shadow: 0 24px 70px rgb(26 49 37 / 12%);
+    }
+
+    .welcome-panel {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 42px;
+      color: #fff;
+      background:
+        radial-gradient(ellipse at 75% 70%, rgb(191 225 160 / 46%), transparent 32%),
+        linear-gradient(145deg, #153d2d, #27704c);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: inherit;
+      font-size: 20px;
+      font-weight: 750;
+      letter-spacing: -0.5px;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 34px;
+      height: 34px;
+      place-items: center;
+      border-radius: 11px;
+      color: #17422f;
+      background: #d7edbd;
+      font-size: 19px;
+    }
+
+    .welcome-copy {
+      max-width: 350px;
+      margin: 55px 0;
+    }
+
+    .welcome-copy h1 {
+      margin: 0 0 16px;
+      font-size: clamp(34px, 4vw, 48px);
+      line-height: 1.08;
+      letter-spacing: -1.8px;
+    }
+
+    .welcome-copy p {
+      margin: 0;
+      color: #d7e8dc;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .welcome-note {
+      margin: 0;
+      color: #d7e8dc;
+      font-size: 13px;
+    }
+
+    .form-panel {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 54px clamp(28px, 6vw, 66px);
+    }
+
+    .form-panel h2 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      letter-spacing: -1px;
+    }
+
+    .subheading {
+      margin: 0 0 32px;
+      color: #6b756f;
+      font-size: 14px;
+    }
+
+    .field {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 13px;
+      font-weight: 650;
+    }
+
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      min-height: 48px;
+      padding: 0 14px;
+      border: 1px solid #dce3dd;
+      border-radius: 9px;
+      outline: none;
+      background: #fff;
+      color: #17211d;
+      font: inherit;
+      transition: border-color 150ms ease, box-shadow 150ms ease;
+    }
+
+    input[type="email"]::placeholder,
+    input[type="password"]::placeholder {
+      color: #a0aaa3;
+    }
+
+    input[type="email"]:focus,
+    input[type="password"]:focus {
+      border-color: #31845a;
+      box-shadow: 0 0 0 3px rgb(49 132 90 / 14%);
+    }
+
+    .form-options {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 2px 0 24px;
+      font-size: 13px;
+    }
+
+    .remember {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0;
+      color: #56625b;
+      font-weight: 450;
+    }
+
+    input[type="checkbox"] {
+      width: 15px;
+      height: 15px;
+      margin: 0;
+      accent-color: #26734b;
+    }
+
+    a {
+      color: #26734b;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    button {
+      width: 100%;
+      min-height: 49px;
+      border: 0;
+      border-radius: 9px;
+      color: #fff;
+      background: #26734b;
+      cursor: pointer;
+      font: inherit;
+      font-weight: 700;
+      transition: background 150ms ease, transform 150ms ease;
+    }
+
+    button:hover {
+      background: #1d5e3c;
+    }
+
+    button:active {
+      transform: translateY(1px);
+    }
+
+    .signup {
+      margin: 24px 0 0;
+      color: #6b756f;
+      font-size: 13px;
+      text-align: center;
+    }
+
+    @media (max-width: 680px) {
+      body {
+        padding: 16px;
+      }
+
+      .page {
+        min-height: 0;
+        grid-template-columns: 1fr;
+      }
+
+      .welcome-panel {
+        min-height: 210px;
+        padding: 26px;
+      }
+
+      .welcome-copy {
+        margin: 34px 0 10px;
+      }
+
+      .welcome-copy h1 {
+        font-size: 32px;
+      }
+
+      .welcome-copy p,
+      .welcome-note {
+        display: none;
+      }
+
+      .form-panel {
+        padding: 34px 26px 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="welcome-panel" aria-label="Welcome to ShopEase">
+      <a class="brand" href="#" aria-label="ShopEase home">
+        <span class="brand-mark" aria-hidden="true">s</span>
+        ShopEase
+      </a>
+      <div class="welcome-copy">
+        <h1>Good finds.<br>Good feelings.</h1>
+        <p>Sign in to pick up where you left off and discover something you'll love.</p>
+      </div>
+      <p class="welcome-note">Thoughtful picks for everyday living.</p>
+    </section>
+
+    <section class="form-panel" aria-labelledby="login-heading">
+      <h2 id="login-heading">Welcome back</h2>
+      <p class="subheading">Sign in to your ShopEase account.</p>
+
+      <form action="#" method="get">
+        <div class="field">
+          <label for="email">Email address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter your password"
+            autocomplete="current-password"
+            required
+          >
+        </div>
+
+        <div class="form-options">
+          <label class="remember" for="remember">
+            <input type="checkbox" id="remember" name="remember">
+            Remember me
+          </label>
+          <a href="#">Forgot password?</a>
+        </div>
+
+        <button type="submit">Sign in</button>
+      </form>
+
+      <p class="signup">New to ShopEase? <a href="#">Create an account</a></p>
+    </section>
+  </main>
+</body>
+</html>
